@@ -115,7 +115,7 @@
 - [jordienr/astro-design-system](https://github.com/jordienr/astro-design-system) - This is a theme/starter project for design systems built in Astro. You can install and import your own component library and document all your design decisions and components.
 - [JonasKruckenberg/tauri-astro-template](https://github.com/JonasKruckenberg/tauri-astro-template) - Tauri, Astro, and Svelte template
 - [treefarmstudio/simple-blog-astro](https://github.com/treefarmstudio/simple-blog-astro) - A minimal, modern blog theme using Astro
-- [shim369/Astro-MicroCMS-Site](https://github.com/shim369/Astro-MicroCMS-Site) - Jamstack with headless CMS
+- [shim369/Astro-MicroCMS-Site](https://github.com/shim369/Astro-MicroCMS-Site) - A Jamstack portfolio site built with Astro 7 and microCMS: posts loaded through the Content Layer and rendered as static HTML, with View Transitions and GSAP.
 - [magnuswahlstrand/astro-supabase-vercel](https://github.com/magnuswahlstrand/astro-supabase-vercel) - 
 - [cosmicjs/simple-astro-blog](https://github.com/cosmicjs/simple-astro-blog) - A simple astro blog powered by the Cosmic CMS
 - [BryceRussell/astro-headless-ui](https://github.com/BryceRussell/astro-headless-ui) - A headless component library for Astro
